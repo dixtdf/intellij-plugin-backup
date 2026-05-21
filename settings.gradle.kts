@@ -1,6 +1,6 @@
 import org.jetbrains.intellij.platform.gradle.extensions.intellijPlatform
 
-rootProject.name = "IntelliJ Platform Plugin Template"
+rootProject.name = "BackupPlugin"
 
 pluginManagement {
     plugins {
@@ -18,7 +18,9 @@ plugins {
 dependencyResolutionManagement {
     // Configure all projects' repositories
     repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
         mavenCentral()
+        maven { url = uri("https://jitpack.io") }
 
         // IntelliJ Platform Gradle Plugin Repositories Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-repositories-extension.html
         intellijPlatform {

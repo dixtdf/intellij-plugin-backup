@@ -15,3 +15,7 @@ dependencies {
         testFramework(TestFrameworkType.Platform)
     }
 }
+
+//intellijPlatform {
+//    sandboxContainer.set(file("${project.projectDir}/.sandbox"))
+//}

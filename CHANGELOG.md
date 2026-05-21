@@ -1,7 +1,18 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
-# intellij-plugin-backup Changelog
+# Changelog / 更新日志
 
-## [Unreleased]
-### Added
-- Initial scaffold created from [IntelliJ Platform Plugin Template](https://github.com/JetBrains/intellij-platform-plugin-template)
+All notable changes to this project will be documented in this file.
+本项目的所有重要变更都将记录在此文件中。
+
+## [1.0.0] - 2026-05-21
+
+### Added / 新增
+- **Plugin Export**: Support exporting the currently installed third-party plugin list to a JSON file.
+    - **插件导出**：支持将当前已安装的第三方插件列表导出为 JSON 配置文件。
+- **Batch Restore**: Support importing JSON files to batch download and reinstall plugins in the background.
+    - **批量恢复**：支持导入 JSON 文件，在后台自动联网批量下载并恢复安装插件。
+- **Progress Indicator**: Added a visual background task progress bar showing download status and percentage.
+    - **进度提示**：引入后台任务可视化进度条，清晰展示当前下载状态与整体进度。
+- **Internationalization (i18n)**: Fully supported English and Chinese localizations.
+    - **国际化支持**：完整支持中英文双语切换（i18n）。
