@@ -1,5 +1,9 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
+# Background / 背景
+Developed out of sheer frustration: the official settings export misses your plugins, forcing manual reinstalls every time. This plugin solves that exact hassle.
+我也不想开发这个插件，但是官方的导出配置不包含插件，每次我都要重新手动安装插件，非常麻烦！
+
 # Changelog / 更新日志
 
 All notable changes to this project will be documented in this file.

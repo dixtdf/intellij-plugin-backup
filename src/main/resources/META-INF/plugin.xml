@@ -1,10 +1,10 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.dixtdf.intellijpluginbackup</id>
-    <name>user-component-backup</name>
+    <name>intellij-plugin-backup</name>
     <vendor>dixtdf</vendor>
     <description><![CDATA[
-    <p><b>plugin-backup</b> is a simple and efficient utility designed to back up and restore your third-party plugins.</p>
+    <p><b>intellij-plugin-backup</b> is a simple and efficient utility designed to back up and restore your third-party plugins in IntelliJ.</p>
     <ul>
         <li><b>Export:</b> Easily export your currently installed third-party plugin list into a single JSON file.</li>
         <li><b>Restore:</b> Import the JSON file to batch-download and reinstall your plugins in the background, complete with a clear progress indicator.</li>
@@ -12,7 +12,7 @@
 
     <hr/>
 
-    <p><b>plugin-backup</b> 插件备份与恢复工具，助你轻松管理开发环境。</p>
+    <p><b>intellij-plugin-backup</b> 是一款专为 IntelliJ 开发的插件备份与恢复工具，助你轻松管理开发环境。</p>
     <ul>
         <li><b>一键导出：</b> 快速将当前已安装的第三方插件列表导出为一个 JSON 配置文件。</li>
         <li><b>批量恢复：</b> 导入 JSON 文件后，插件将在后台自动联网批量下载并安装，并伴有清晰的进度条提示。</li>
@@ -22,6 +22,9 @@
     <depends>com.intellij.modules.platform</depends>
 
     <resource-bundle>messages.MyBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
 
     <actions>
         <group id="com.github.dixtdf.intellijpluginbackup.action.BackupGroup"
